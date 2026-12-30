@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0f0b0a">
+  <title>TK SMASH'D Burger | المنيو</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="splash"><img id="splashLogo" alt=""><b>SMASH'D</b><i></i></div>
+  <div id="progress"></div>
+  <header class="hero">
+    <canvas id="embers"></canvas>
+    <div class="brand"><img class="logo" id="logo" alt="TK SMASH'D"><div class="acts" id="acts"></div></div>
+    <div class="ghost" id="ghost"></div>
+    <div class="stage" id="stage"><div class="glow"></div><div class="ring"></div><img id="heroImg" alt=""><span class="tagp" id="hPrice"></span></div>
+    <div class="hinfo" id="hinfo"><h1 id="hName"></h1><p id="hDesc"></p></div>
+    <div class="hbtns"><button id="hAdd">أضف للطلب 🔥</button><a href="#s0">كل المنيو</a></div>
+    <div class="dots" id="dots"></div>
+  </header>
+  <div class="tape"><div id="tape"></div></div>
+  <nav><div class="wrap" id="nav"></div></nav>
+  <div class="wrap search"><input id="q" type="search" placeholder="🔎 ابحث عن وجبتك..." aria-label="بحث"></div>
+  <main class="wrap" id="menu"></main>
+  <footer>
+    <div class="wrap">
+      <div class="disp" style="font-size:30px;color:#fff">زورونا بالمحل 📍</div>
+      <img class="shop" id="shop" alt="محل TK SMASH'D" loading="lazy">
+    </div>
+    <div class="disp" style="font-size:26px;color:#fff">صحتين وهنا ❤️</div>
+    الأسعار بالليرة السورية
+  </footer>
+  <div id="bar"><button id="openCart"><span id="count"></span><span class="price" id="sum" style="color:#fff"></span></button></div>
+
+  <dialog id="product">
+    <button class="x" data-close aria-label="إغلاق">✕</button>
+    <img id="dImg" alt=""><h3 id="dName"></h3><div id="dEn"></div><p id="dDesc"></p>
+    <div class="chips" id="dSizes"></div>
+    <div class="step"><button id="more">+</button><span id="dQty"></span><button id="less">−</button></div>
+    <button class="big" id="addBtn"></button>
+  </dialog>
+
+  <dialog id="cart">
+    <button class="x" data-close aria-label="إغلاق">✕</button>
+    <h3 class="title">طلبك</h3>
+    <div id="lines"></div>
+    <div class="row"><b>الإجمالي</b><b class="price" id="total"></b></div>
+    <div class="chips" id="types" style="margin-top:12px"></div>
+    <input class="field" id="name" placeholder="الاسم">
+    <input class="field" id="table" placeholder="رقم الطاولة" inputmode="numeric">
+    <input class="field" id="address" placeholder="العنوان بالتفصيل">
+    <textarea class="field" id="note" rows="2" placeholder="ملاحظات (مثلاً: بدون بصل)"></textarea>
+    <div id="err"></div>
+    <button class="big wa" id="send">إرسال الطلب على واتساب</button>
+  </dialog>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "brand": "TK SMASH'D Burger",
+  "brandShort": "SMASH'D",
+  "currency": "ل.س",
+  "phone": "0980085704",
+  "whatsapp": "963980085704",
+  "instagram": "",
+  "location": "",
+  "logo": "assets/images/logo.webp",
+  "shopImage": "assets/images/shop.webp",
+  "hero": [
+    "b6",
+    "c6",
+    "b4",
+    "m2",
+    "b1"
+  ],
+  "orderTypes": [
+    "داخل المطعم",
+    "سفري",
+    "دليفري"
+  ]
+}

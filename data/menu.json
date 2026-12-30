@@ -1,0 +1,475 @@
+[
+  {
+    "id": "cat-0",
+    "title": "سماش برغر",
+    "visible": true,
+    "items": [
+      {
+        "id": "b0",
+        "img": "assets/images/b0.webp",
+        "ar": "تشيز برغر كلاسيك",
+        "en": "CLASSIC CHEESEBURGER",
+        "desc": "لحم مشوي، جبن شيدر، خس، طماطم، مخلل خيار، صوص برغر تقليدي (مايونيز، كاتشب، خردل).",
+        "prices": [
+          [
+            "",
+            450
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "b1",
+        "img": "assets/images/b1.webp",
+        "ar": "سماش برغر",
+        "en": "SMASH BURGER",
+        "desc": "لحم مقرمش، جبن أمريكي ذائب، بصل مشوي أو طازج، مخلل، صوص خاص.",
+        "prices": [
+          [
+            "",
+            450
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "b2",
+        "img": "assets/images/b2.webp",
+        "ar": "مشروم سويس برغر",
+        "en": "MUSHROOM SWISS BURGER",
+        "desc": "لحم، شرائح فطر مكرمل بالزبدة، جبن سويسري ذائب، صوص كريمي أو ثوم محمص.",
+        "prices": [
+          [
+            "",
+            450
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "b3",
+        "img": "assets/images/b3.webp",
+        "ar": "باربيكيو بيكون برغر",
+        "en": "BBQ BACON BURGER",
+        "desc": "لحم، جبن شيدر، حلقات بصل مقلية أو مكرملة، صوص باربيكيو.",
+        "prices": [
+          [
+            "",
+            450
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "b4",
+        "img": "assets/images/b4.webp",
+        "ar": "ترافل برغر",
+        "en": "TRUFFLE BURGER",
+        "desc": "لحم، جبن غودا أو شيدر معتق، بصل مكرمل، صوص الكمأة (الترافل) الكريمي، جرجير.",
+        "prices": [
+          [
+            "",
+            450
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "b5",
+        "img": "assets/images/b5.webp",
+        "ar": "هالبينو سبايسي برغر",
+        "en": "JALAPENO SPICY BURGER",
+        "desc": "لحم، شرائح فلفل هالبينو، جبن حار أو شيدر، خس، صوص سريراتشا مايونيز.",
+        "prices": [
+          [
+            "",
+            450
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "b6",
+        "img": "assets/images/b6.webp",
+        "ar": "دبل / تربل برغر",
+        "en": "DOUBLE / TRIPLE BURGER",
+        "desc": "شريحتان أو ثلاث من اللحم والجبن الذائب، بصل مفروم، مخلل خيار، صوص برغر (بدون خضار ورقية).",
+        "prices": [
+          [
+            "",
+            450
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-1",
+    "title": "كريسبي برغر",
+    "visible": true,
+    "items": [
+      {
+        "id": "c0",
+        "img": "assets/images/c0.webp",
+        "ar": "كريسبي تشيز",
+        "en": "CRISPY CHEESE",
+        "desc": "صدر دجاج مقلي مقرمش، جبن شيدر أو أمريكي ذائب، خس، طماطم، مخلل خيار، صوص برغر تقليدي، مايونيز.",
+        "prices": [
+          [
+            "",
+            350
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "c1",
+        "img": "assets/images/c1.webp",
+        "ar": "كريسبي سبايسي زنجر",
+        "en": "CRISPY SPICY ZINGER",
+        "desc": "صدر دجاج مقلي مقرمش حار، شرائح فلفل هالبينو، خس أو كولسلو، صوص سريراتشا مايونيز.",
+        "prices": [
+          [
+            "",
+            350
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "c2",
+        "img": "assets/images/c2.webp",
+        "ar": "كريسبي هوني ماسترد",
+        "en": "CRISPY HONEY MUSTARD",
+        "desc": "صدر دجاج مقلي مقرمش، صوص عسل وخردل، خس، مخلل خيار.",
+        "prices": [
+          [
+            "",
+            350
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "c3",
+        "img": "assets/images/c3.webp",
+        "ar": "كريسبي كولسلو",
+        "en": "CRISPY COLESLAW",
+        "desc": "صدر دجاج مقلي مقرمش، سلطة كولسلو (ملفوف وجزر بالمايونيز)، مخلل خيار، صوص خفيف.",
+        "prices": [
+          [
+            "",
+            350
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "c4",
+        "img": "assets/images/c4.webp",
+        "ar": "كريسبي باربيكيو",
+        "en": "CRISPY BBQ",
+        "desc": "صدر دجاج مقلي مقرمش، جبن شيدر، حلقات بصل مقلية، صوص باربيكيو.",
+        "prices": [
+          [
+            "",
+            350
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "c5",
+        "img": "assets/images/c5.webp",
+        "ar": "كريسبي رانش",
+        "en": "CRISPY RANCH",
+        "desc": "صدر دجاج مقلي مقرمش، صوص رانش كريمي، خس، طماطم، مخلل.",
+        "prices": [
+          [
+            "",
+            350
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "c6",
+        "img": "assets/images/c6.webp",
+        "ar": "كريسبي شيدر صوص",
+        "en": "CRISPY CHEDDAR SAUCE",
+        "desc": "صدر دجاج مقلي مقرمش مغطى بصوص جبن شيدر سائل، هالبينو، صوص ثوم أو مايونيز.",
+        "prices": [
+          [
+            "",
+            350
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-2",
+    "title": "وجبات كريسبي",
+    "visible": true,
+    "items": [
+      {
+        "id": "s3",
+        "img": "assets/images/s3.webp",
+        "ar": "وجبة كريسبي",
+        "en": "CRISPY MEAL",
+        "desc": "قطع دجاج كريسبي مقرمشة، بطاطا، صوص خاص.",
+        "prices": [
+          [
+            "صغير",
+            600
+          ],
+          [
+            "كبير",
+            900
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "m0",
+        "img": "assets/images/m0.webp",
+        "ar": "وجبة كلاسيك",
+        "en": "CLASSIC CRISPY MEAL",
+        "desc": "قطع دجاج كريسبي مقرمشة مع بطاطا، كول سلو، وصوص كوكتيل.",
+        "prices": [
+          [
+            "وسط",
+            600
+          ],
+          [
+            "كبير",
+            900
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "m1",
+        "img": "assets/images/m1.webp",
+        "ar": "وجبة سويت تشيلي",
+        "en": "SWEET CHILI MEAL",
+        "desc": "كريسبي بصوص سويت تشيلي، بطاطا، شيدر، وسمسم.",
+        "prices": [
+          [
+            "وسط",
+            600
+          ],
+          [
+            "كبير",
+            900
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "m2",
+        "img": "assets/images/m2.webp",
+        "ar": "وجبة ديناميت",
+        "en": "FIRE DYNAMITE MEAL",
+        "desc": "كريسبي بصوص ديناميت حار، بطاطا، هالبينو، وصوص.",
+        "prices": [
+          [
+            "وسط",
+            600
+          ],
+          [
+            "كبير",
+            900
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "m3",
+        "img": "assets/images/m3.webp",
+        "ar": "وجبة باربيكيو",
+        "en": "SMOKY BBQ MEAL",
+        "desc": "كريسبي بصوص باربيكيو مدخن، بطاطا، بصل مقرمش، وشيدر.",
+        "prices": [
+          [
+            "وسط",
+            600
+          ],
+          [
+            "كبير",
+            900
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "m4",
+        "img": "assets/images/m4.webp",
+        "ar": "وجبة هني ماسترد",
+        "en": "HONEY MUSTARD MEAL",
+        "desc": "كريسبي بصوص عسل وخردل، بطاطا، سلطة، وجبنة.",
+        "prices": [
+          [
+            "وسط",
+            600
+          ],
+          [
+            "كبير",
+            900
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "m5",
+        "img": "assets/images/m5.webp",
+        "ar": "وجبة رانش ومشروم",
+        "en": "RANCH MUSHROOM MEAL",
+        "desc": "كريسبي مع فطر مشوح، بطاطا، صوص رانش، وجبنة.",
+        "prices": [
+          [
+            "وسط",
+            600
+          ],
+          [
+            "كبير",
+            900
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "m6",
+        "img": "assets/images/m6.webp",
+        "ar": "وجبة تكساس كول سلو",
+        "en": "TEXAS SLAW MEAL",
+        "desc": "كريسبي مع كول سلو، بطاطا، مخلل، وصوص رانش.",
+        "prices": [
+          [
+            "وسط",
+            600
+          ],
+          [
+            "كبير",
+            900
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-3",
+    "title": "سندويش وبطاطا",
+    "visible": true,
+    "items": [
+      {
+        "id": "s0",
+        "img": "assets/images/s0.webp",
+        "ar": "سندويش بطاطا",
+        "en": "FRIES SANDWICH",
+        "desc": "بطاطا مقلية مقرمشة، كتشب، مايونيز.",
+        "prices": [
+          [
+            "",
+            150
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "s2",
+        "img": "assets/images/s2.webp",
+        "ar": "سندويش فاهيتا",
+        "en": "FAHITA SANDWICH",
+        "desc": "دجاج، فطر، موزاريلا، ذرة، صوص خاص.",
+        "prices": [
+          [
+            "",
+            350
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      },
+      {
+        "id": "s1",
+        "img": "assets/images/s1.webp",
+        "ar": "وجبة بطاطا",
+        "en": "FRIES MEAL",
+        "desc": "بطاطا مقلية مقرمشة، بهار بطاطا خاص، مايونيز، كتشب.",
+        "prices": [
+          [
+            "صغير",
+            100
+          ],
+          [
+            "وسط",
+            200
+          ],
+          [
+            "كبير",
+            300
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-4",
+    "title": "المشروبات",
+    "visible": true,
+    "items": [
+      {
+        "id": "s4",
+        "img": "assets/images/s4.webp",
+        "ar": "مشروبات غازية",
+        "en": "DRINKS",
+        "desc": "اختر مشروبك.",
+        "prices": [
+          [
+            "بيبسي",
+            75
+          ],
+          [
+            "سفن أب",
+            75
+          ],
+          [
+            "كنزا",
+            75
+          ]
+        ],
+        "available": true,
+        "badge": ""
+      }
+    ]
+  }
+]
