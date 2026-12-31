@@ -96,15 +96,16 @@ async function init() {
 
   // منشئ البرغر
   let builderQty = 1;
-  const selectedProtein = () => document.querySelector('input[name="protein"]:checked').value;
+  const selectedProtein = () => document.querySelector('input[name="protein"]:checked')?.value || '';
   const selectedExtras = () => [...document.querySelectorAll('#builder input[name="extras"]:checked')].map(el => el.value);
   const calculateBuilder = () => {
     const protein = selectedProtein();
     const extras = selectedExtras();
-    const price = BUILDER_PRICES.protein[protein] + extras.reduce((sum, name) => sum + (BUILDER_PRICES.extras[name] || 0), 0);
+    const price = (BUILDER_PRICES.protein[protein] || 0) + extras.reduce((sum, name) => sum + (BUILDER_PRICES.extras[name] || 0), 0);
+    renderLiveBurger(protein, extras);
     $('builderTotal').textContent = money(price * builderQty);
     $('builderQty').textContent = builderQty;
-    $('builderSummary').textContent = `${protein}${extras.length ? ' • ' + extras.join('، ') : ''}`;
+    $('builderSummary').textContent = protein ? `${protein}${extras.length ? ' • ' + extras.join('، ') : ''}` : 'ابدأ باختيار البروتين';
     $('beefPrice').textContent = money(BUILDER_PRICES.protein['لحم']);
     $('chickenPrice').textContent = money(BUILDER_PRICES.protein['دجاج كريسبي']);
     document.querySelectorAll('#builder input[name="extras"]').forEach(el => {
@@ -113,12 +114,27 @@ async function init() {
     });
     return { protein, extras, price };
   };
-  $('openBuilder').onclick = () => { builderQty = 1; calculateBuilder(); $('builder').showModal(); };
+
+  function renderLiveBurger(protein, extras) {
+    const stage = $('liveBurger');
+    if (!stage) return;
+    stage.querySelectorAll('[data-layer]').forEach(layer => {
+      const chosen = extras.includes(layer.dataset.layer);
+      layer.classList.toggle('is-visible', chosen);
+    });
+    const meat = $('liveProtein');
+    meat.className = 'burger-layer layer-protein';
+    if (protein) meat.classList.add(protein === 'لحم' ? 'is-beef' : 'is-chicken');
+    $('burgerHint').textContent = protein || extras.length ? 'شاهد برغرك يتكوّن مع كل اختيار' : 'ابدأ باختيار مكونات برغرك';
+  }
+
+  $('openBuilder').onclick = () => { builderQty = 1; document.querySelectorAll('#builder input').forEach(el => el.checked = false); calculateBuilder(); $('builder').showModal(); };
   $('builder').addEventListener('change', calculateBuilder);
   $('builderPlus').onclick = () => { builderQty++; calculateBuilder(); };
   $('builderMinus').onclick = () => { if (builderQty > 1) builderQty--; calculateBuilder(); };
   $('addCustomBurger').onclick = () => {
     const { protein, extras, price } = calculateBuilder();
+    if (!protein) { alert('يرجى اختيار البروتين أولاً'); return; }
     const details = [protein, ...extras];
     const signature = details.join('|');
     const key = `custom-${signature}`;
