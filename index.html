@@ -28,6 +28,12 @@
   <div class="tape"><div id="tape"></div></div>
   <nav><div class="wrap" id="nav"></div></nav>
   <div class="wrap search"><input id="q" type="search" placeholder="🔎 ابحث عن وجبتك..." aria-label="بحث"></div>
+  <section class="builder-entry wrap" id="builderEntry">
+    <div class="builder-banner">
+      <div><span class="builder-kicker">YOUR BURGER. YOUR RULES.</span><h2>اصنع برغرك بنفسك 🍔</h2><p>اختر المكونات بالطريقة التي تحبها.</p></div>
+      <button id="openBuilder" type="button">ابدأ البناء <b>←</b></button>
+    </div>
+  </section>
   <main class="wrap" id="menu"></main>
   <footer>
     <div class="wrap">
@@ -45,6 +51,34 @@
     <div class="chips" id="dSizes"></div>
     <div class="step"><button id="more">+</button><span id="dQty"></span><button id="less">−</button></div>
     <button class="big" id="addBtn"></button>
+  </dialog>
+
+  <dialog id="builder">
+    <button class="x" data-close aria-label="إغلاق">✕</button>
+    <div class="builder-head"><span>BUILD YOUR OWN</span><h3>اصنع برغرك بنفسك</h3><p>كوّن وجبتك خطوة بخطوة</p></div>
+    <div class="builder-preview"><div class="burger-emoji">🍔</div><div><b id="builderSummary">ابدأ باختيار البروتين</b><small>كل اختيار يظهر ضمن تفاصيل طلبك</small></div></div>
+    <div class="builder-group"><h4>١. اختر البروتين <em>مطلوب</em></h4>
+      <label class="builder-option"><input type="radio" name="protein" value="لحم" checked><span>🍔 لحم</span><b id="beefPrice"></b></label>
+      <label class="builder-option"><input type="radio" name="protein" value="دجاج كريسبي"><span>🍗 دجاج كريسبي</span><b id="chickenPrice"></b></label>
+    </div>
+    <div class="builder-group"><h4>٢. الجبن</h4>
+      <label class="builder-option"><input type="checkbox" name="extras" value="جبنة شيدر" data-price="0"><span>🧀 جبنة شيدر</span><b>+0</b></label>
+      <label class="builder-option"><input type="checkbox" name="extras" value="جبنة إضافية" data-price="0"><span>🧀 جبنة إضافية</span><b>+0</b></label>
+    </div>
+    <div class="builder-group"><h4>٣. الصلصات</h4>
+      <label class="builder-option"><input type="checkbox" name="extras" value="صوص سماش" data-price="0"><span>صوص سماش</span><b>+0</b></label>
+      <label class="builder-option"><input type="checkbox" name="extras" value="مايونيز" data-price="0"><span>مايونيز</span><b>+0</b></label>
+      <label class="builder-option"><input type="checkbox" name="extras" value="باربكيو" data-price="0"><span>باربكيو</span><b>+0</b></label>
+      <label class="builder-option"><input type="checkbox" name="extras" value="سبايسي" data-price="0"><span>سبايسي</span><b>+0</b></label>
+    </div>
+    <div class="builder-group"><h4>٤. الإضافات</h4>
+      <label class="builder-option"><input type="checkbox" name="extras" value="خس" data-price="0"><span>🥬 خس</span><b>+0</b></label>
+      <label class="builder-option"><input type="checkbox" name="extras" value="طماطم" data-price="0"><span>🍅 طماطم</span><b>+0</b></label>
+      <label class="builder-option"><input type="checkbox" name="extras" value="مخلل" data-price="0"><span>🥒 مخلل</span><b>+0</b></label>
+      <label class="builder-option"><input type="checkbox" name="extras" value="بصل" data-price="0"><span>🧅 بصل</span><b>+0</b></label>
+    </div>
+    <div class="builder-bottom"><div class="builder-quantity"><button id="builderMinus" type="button">−</button><b id="builderQty">1</b><button id="builderPlus" type="button">+</button></div><strong id="builderTotal"></strong></div>
+    <button class="big" id="addCustomBurger" type="button">أضف البرغر إلى السلة</button>
   </dialog>
 
   <dialog id="cart">
